@@ -1,1 +1,7 @@
-plugins { id 'com.android.application' version '8.7.3' apply false }
+plugins { id 'com.android.application' }
+android {
+ namespace 'br.com.rumoibge.treino'
+ compileSdk 35
+ defaultConfig { applicationId 'br.com.rumoibge.treino'; minSdk 23; targetSdk 34; versionCode 241; versionName '24.1' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
