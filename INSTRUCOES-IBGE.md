@@ -1,0 +1,3 @@
+# Rumo ao IBGE V24.1 — projeto Android independente
+
+Extrair o ZIP e enviar seu conteúdo para a raiz da branch `rumo-ibge-v24-1` do SIGMA, incluindo a pasta oculta `.github`. Não enviar o ZIP fechado. Não substituir arquivos de outros projetos. Preferir repositório privado. O push nessa branch dispara a compilação. Em Actions, abrir o run e baixar o artefato ZIP, extrair o APK e instalar. APK debug para testes, não distribuição oficial. O aplicativo é independente do IBGE. A interface HTML original foi preservada; o armazenamento usa WebView e backup JSON. Testar restauração, exportação, cores e persistência no dispositivo.
